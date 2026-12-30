@@ -1,4 +1,4 @@
-const CACHE_NAME = 'photozeta-cache-v2';
+const CACHE_NAME = 'photozeta-cache-v3';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -6,7 +6,9 @@ const ASSETS_TO_CACHE = [
   './icon.jpg',
   'https://cdn.tailwindcss.com',
   'https://unpkg.com/lucide@latest',
-  'https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js'
+  'https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js',
+  'https://unpkg.com/fix-webm-duration@1.0.5/fix-webm-duration.js',
+  'https://cdn.jsdelivr.net/npm/mp4-muxer@5.1.3/build/mp4-muxer.min.js'
 ];
 
 self.addEventListener('install', (event) => {
